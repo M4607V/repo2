@@ -1,1 +1,1 @@
-#This is my first meadme.md file made on vsc (local) and then cloned onto remote 
+# This is my first meadme.md file made on vsc (local) and then cloned onto remote github
